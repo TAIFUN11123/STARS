@@ -28,7 +28,7 @@ from anypay import ANYPAY_ENABLED, payment_link, fetch_paid_amount
 BOT_TOKEN = os.getenv("BOT_TOKEN")
 CRYPTO_TOKEN = os.getenv("CRYPTO_TOKEN")
 
-ADMIN_IDS = [1800089290, 8278827530]  # <-- впиши сюда все ID через запятую
+ADMIN_IDS = [1800089290, 8385943123]  # <-- впиши сюда все ID через запятую
 ADMIN_IDS = list(dict.fromkeys(ADMIN_IDS))
 ADMIN_ID = ADMIN_IDS[0]
 
